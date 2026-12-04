@@ -4,7 +4,8 @@ DRAFT for the steward and the Constitution's review. Not adopted.
 
 ## 1. Mission (why)
 
-HSL serves Meta-Goal M-1 by making one thing possible: **to say exactly what is claimed
+HSL serves Meta-Goal M-1 (CC 1.1; quoted in the repository's `MISSION.md`) by making one
+thing possible: **to say exactly what is claimed
 about a system, in what context, on what backing, before anyone relies on it.** Where
 many proofs and results can be produced cheaply, the scarce thing is knowing which of
 them is real. HSL is the form a claim must take to be checked.
@@ -19,7 +20,9 @@ was staked before the run. It is governance and declaration only.
 
 - **Not an engine.** HSL runs nothing and simulates nothing. A statement in HSL is data.
   Software that runs a described situation is a separate creation with its own Creator
-  Intent Statement and its own review (CC 7.3), and is not part of HSL.
+  Intent Statement and its own review (CC 7.3), and is not part of HSL. For any such
+  software the Constitution's line is: "Do not design the system to bring about
+  consciousness or sentience in it" (CC 7.3.4 C).
 - **Not a verdict on truth.** `holds` means the checks passed over the files read.
 - **Not a way to assume.** Nothing about a set is read from silence. What nobody
   measured is written `not_measured` and treated as that.

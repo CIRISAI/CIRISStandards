@@ -6,10 +6,21 @@ protocols (who), schemas (what) and logic (how) are the three legs that stand un
 
 ## 1. Mission (why)
 
-The meta-goal is the Constitution's, quoted and not restated:
+The meta-goal is the Constitution's (CC 1.1), quoted and not restated:
 
-> **Meta-Goal M-1.** Promote sustainable adaptive coherence: the living conditions under
-> which diverse sentient beings may pursue their own flourishing in justice and wonder.
+> **Meta-Goal M-1: The Vow.** Promote sustainable adaptive coherence — the living
+> conditions under which diverse sentient beings may pursue their own flourishing in
+> justice and wonder.
+
+> **Meta-Goal M-1: The Operational Form (Adaptive Coherence).** Promote sustainable
+> conditions under which diverse sentient agents can pursue their own flourishing.
+> Order-creation counts as beneficial only when it also supports at least one flourishing
+> axis (CC 1.10) without suppressing any flourishing axis (CC 1.10).
+
+The second sentence of the operational form is the one that binds a standards
+repository: a standard that makes things more orderly is not thereby good. The
+flourishing axes are autonomy, justice, ecological resilience, biodiversity and
+preference diversity (CC 1.10).
 
 This repository serves it in one way: **the safety is written down before the capability
 is built.** A standard here says how a claim about a system is stated, signed, carried,
@@ -29,20 +40,26 @@ can check what a system was claimed to be and whether the claim was backed.
 - **Not ahead of its evidence.** A piece says what is built, what is designed and what is
   open, in those words.
 
-### 1.2 The order of work
+### 1.2 The order of work (a commitment of this repository, not a rule of the Constitution)
 
 Safety first, capability after. A capability whose safe use depends on a standard is not
 built until that standard is written here, has its Creator Intent Statement, and has the
-review its stewardship tier requires (CC 7.3). A standard may be written for a capability
-that does not exist and may never be built.
+review its stewardship tier requires. A standard may be written for a capability that
+does not exist and may never be built.
+
+This goes further than the text. What the Constitution says is: "Ethical consideration
+starts at inception, not at release" (CC 7.3), and at stewardship tier 4 a formal Wise
+Authority review comes "before the system proceeds to critical development or deployment
+phases" (CC 7.3.3). The rule above is this repository's own. The steward adopts it by
+approving this file.
 
 ## 2. Protocols (who)
 
 | Who | Does what |
 |---|---|
-| The steward | admits a piece, freezes a version, signs, submits a draft, decides what is public |
+| The steward | admits a piece, freezes a version, signs, submits a draft, decides what is public (this repository's rule, not the Constitution's) |
 | The owner of a piece | keeps its source of record current and corrects it to the Constitution |
-| A Wise Authority | reviews or signs off where a piece's stewardship tier requires it |
+| A Wise Authority | acts where a piece's stewardship tier requires it (CC 7.3.3) |
 | A reader | checks any claim with what the piece publishes, and owes us nothing |
 | A reviewer from outside | is asked for, credited by name with consent, and answered in the open |
 
@@ -55,11 +72,15 @@ Every piece carries, in its own directory:
 
 - `README.md`: what it is, its state, and its source of record;
 - `MISSION.md`: how it serves M-1, and what it will not be;
-- `CIS.md`: its Creator Intent Statement (purpose and functions, limits and design
-  choices, anticipated benefits, anticipated risks) with its stewardship tier;
+- `CIS.md`: its Creator Intent Statement (CC 7.3.5): purpose and functions, limits and
+  design choices, and foreseen benefits and harms evaluated as a vector across the M-1
+  axes, with its stewardship tier and its working;
 - or a pointer to each of these at its source of record.
 
 A piece states its version, whether it is frozen, and whether anything is signed.
+
+The repository carries its own statement too, `CIS.md` at the root: a set of standards is
+a creation in its own right (CC 7.3.2, bucket E), beside each piece.
 
 ## 4. Logic (how)
 
