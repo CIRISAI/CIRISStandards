@@ -67,6 +67,17 @@ The mechanism is public and the hazard is held.
 - **Never held:** whether safety work was done, what the rules are, or a reviewer's
   verdict. Secrecy about those hides weak work and is not what this rule permits.
 
+Two limits from the Constitution apply to anything held. What is public must not
+misstate what is held: "honest representation of capabilities and limitations" and
+"Creators must be truthful and clear about the intended purpose, design, and foreseeable
+impacts of their creations" (CC 7.3.1). And the reviewers the tier requires see the
+whole. A held digest stands where the Creator Ledger would otherwise carry the
+statement, so the ledger stays tamper-evident: the digest pins the held bytes.
+
+This rule does not reach the repository itself. The repository is a standards effort
+(bucket E), and its own rationale, anticipated impacts and mitigations are published in
+full (`CIS.md`).
+
 The worked example is [`held/situation-engine.md`](held/situation-engine.md).
 
 ## 2. Protocols (who)
