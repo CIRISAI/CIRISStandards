@@ -1,7 +1,7 @@
 # Creator Intent Statement: the Holon Situation Language
 
-DRAFT for the steward and the Constitution's review (CC 7.3). Not adopted. The tier below
-is a computation offered to the creator, who makes and logs the assessment.
+Adopted by the creator on 6 December 2026 (CC 7.3). The tier below is the creator's
+assessment.
 
 Creation: HSL, spec string `ciris/hsl/0`, version 0, not frozen.
 Buckets (CC 7.3.2): B, informational (a language and a checker; no autonomous part;
@@ -94,7 +94,7 @@ no reader can check more than before, it has done no good.
   nothing more) and in the second rule. No study of how readers take the word exists.
 - **E: "Publish the rationale, anticipated impacts (evaluated as a vector across the M-1
   axes, CC 1.10), and mitigation strategies for the collective action within 30 days of
-  initiation."** This statement and `MISSION.md` are that publication, once adopted and
+  initiation."** This statement and `MISSION.md` are that publication, adopted and
   public. HSL was named on 4 December 2026.
 - **E: "a duty to monitor for and remediate significant unforeseen negative harms."**
   Owed. The route today is the issue tracker of the source of record. No monitoring
@@ -102,7 +102,7 @@ no reader can check more than before, it has done no good.
 
 ## Stewardship (CC 7.3.3)
 
-Computed by the Constitution's keeper for the creator to accept or change.
+Assessed by the creator.
 
 - Contribution Weight 4: "Sole architect or originator of the core concept/system".
 - Intent Weight 3: "Creation purposefully designed and directed towards the specific
@@ -116,12 +116,6 @@ Computed by the Constitution's keeper for the creator to accept or change.
   pathway within the PDMA, potentially requiring ethics consultations or preliminary WA
   information briefings."
 
-**The creator's open choice.** If giving a harmful capability its specification format is
-itself judged severe, Risk Magnitude is 4, "Hazardous". Then the tier is
-ceil(28 / 7) = 4, High: "Formal WA review and comment within the PDMA process before the
-system proceeds to critical development or deployment phases", and "any system assessed
-at RM ≥ 4 opens the Catastrophic-Risk Evaluation".
-
-Either way: "All ST calculations, including CIS and initial RM assessments, along with
+"All ST calculations, including CIS and initial RM assessments, along with
 the Creator Intent Statement, must be logged in a tamper-evident 'Creator Ledger'." That
 entry is the steward's to make.

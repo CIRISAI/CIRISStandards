@@ -1,6 +1,6 @@
 # MISSION.md: the Holon Situation Language
 
-DRAFT for the steward and the Constitution's review. Not adopted.
+Adopted by the steward on 6 December 2026.
 
 ## 1. Mission (why)
 

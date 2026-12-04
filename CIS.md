@@ -1,7 +1,7 @@
 # Creator Intent Statement: CIRIS Standards
 
-DRAFT for the steward and the Constitution's review (CC 7.3). Not adopted. The tier is
-not computed here; it is the creator's assessment, with the Constitution's keeper.
+Adopted by the creator on 6 December 2026 (CC 7.3). The tier below is the creator's
+assessment.
 
 Creation: this repository, a set of standards published together.
 Bucket (CC 7.3.2): E, "The design and implementation of novel laws, policies, protocols,
@@ -50,12 +50,26 @@ the autonomy row and the harm in the preference-diversity row are the ones to wa
 
 - "Publish the rationale, anticipated impacts (evaluated as a vector across the M-1 axes,
   CC 1.10), and mitigation strategies for the collective action within 30 days of
-  initiation." This statement and `MISSION.md`, once adopted and public. The repository
+  initiation." This statement and `MISSION.md`, adopted and public. The repository
   was opened on 5 December 2026.
 - "a duty to monitor for and remediate significant unforeseen negative harms." Owed. No
   route beyond each source of record's issue tracker exists yet.
 
 ## Stewardship (CC 7.3.3)
 
-Tier: to be assessed by the creator, with creator weight, intent weight and risk
-magnitude shown. Creator Ledger entry: the steward's to make.
+Assessed by the creator.
+
+- Contribution Weight 4: "Sole architect or originator of the core concept/system".
+- Intent Weight 3: "Creation purposefully designed and directed towards the specific
+  foreseen outcomes". The risks are named and addressed above.
+- Creator Influence Score: 7.
+- Risk Magnitude 3, "Major: significant but recoverable harm": the worst foreseeable
+  case of a set of standards that runs nothing is false assurance, a system relied on
+  because it conformed.
+- Stewardship Tier: ceil((7 x 3) / 7) = 3, Substantial: "Initiation of a high-scrutiny
+  pathway within the PDMA, potentially requiring ethics consultations or preliminary WA
+  information briefings."
+
+"All ST calculations, including CIS and initial RM assessments, along with the Creator
+Intent Statement, must be logged in a tamper-evident 'Creator Ledger'." That entry is the
+steward's to make.
