@@ -1,6 +1,6 @@
 # MISSION.md: the Holon Situation Language
 
-Adopted by the steward on 6 December 2026.
+Adopted by the steward on 4 December 2026.
 
 ## 1. Mission (why)
 

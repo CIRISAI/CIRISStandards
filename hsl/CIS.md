@@ -1,6 +1,6 @@
 # Creator Intent Statement: the Holon Situation Language
 
-Adopted by the creator on 6 December 2026 (CC 7.3). The tier below is the creator's
+Adopted by the creator on 4 December 2026 (CC 7.3). The tier below is the creator's
 assessment.
 
 Creation: HSL, spec string `ciris/hsl/0`, version 0, not frozen.

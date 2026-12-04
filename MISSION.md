@@ -1,6 +1,6 @@
 # MISSION.md: CIRIS Standards
 
-Adopted by the steward on 6 December 2026.
+Adopted by the steward on 4 December 2026.
 Method: Mission Driven Development (https://ciris.ai/mdd): mission is the seat, and
 protocols (who), schemas (what) and logic (how) are the three legs that stand under it.
 

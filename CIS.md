@@ -1,6 +1,6 @@
 # Creator Intent Statement: CIRIS Standards
 
-Adopted by the creator on 6 December 2026 (CC 7.3). The tier below is the creator's
+Adopted by the creator on 4 December 2026 (CC 7.3). The tier below is the creator's
 assessment.
 
 Creation: this repository, a set of standards published together.
@@ -51,7 +51,7 @@ the autonomy row and the harm in the preference-diversity row are the ones to wa
 - "Publish the rationale, anticipated impacts (evaluated as a vector across the M-1 axes,
   CC 1.10), and mitigation strategies for the collective action within 30 days of
   initiation." This statement and `MISSION.md`, adopted and public. The repository
-  was opened on 5 December 2026.
+  was opened on 4 December 2026.
 - "a duty to monitor for and remediate significant unforeseen negative harms." Owed. No
   route beyond each source of record's issue tracker exists yet.
 
