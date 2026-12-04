@@ -53,6 +53,22 @@ Authority review comes "before the system proceeds to critical development or de
 phases" (CC 7.3.3). The rule above is this repository's own. The steward adopts it by
 approving this file.
 
+### 1.3 What is public and what is held (a commitment of this repository)
+
+The mechanism is public and the hazard is held.
+
+- **Always public:** the rules; that a piece or a capability exists; its state (built,
+  designed, held); its stewardship tier; who has reviewed it and what they found; and
+  the digest of anything held.
+- **May be held privately by the steward:** content that is specific to how a capability
+  could cause harm, such as its detailed hazard analysis, or a description of it precise
+  enough to build from. Held content is named here by digest, so that it cannot be
+  changed unnoticed, and is shown to the reviewers its tier requires.
+- **Never held:** whether safety work was done, what the rules are, or a reviewer's
+  verdict. Secrecy about those hides weak work and is not what this rule permits.
+
+The worked example is [`held/situation-engine.md`](held/situation-engine.md).
+
 ## 2. Protocols (who)
 
 | Who | Does what |
