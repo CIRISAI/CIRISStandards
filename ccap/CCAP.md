@@ -16,7 +16,9 @@ Section 9 says where each is.
    replays the RFC's known answer. A statement signs with the empty context.
 2. Every wrap is under a hybrid KEM. Group key agreement and the link handshake are
    X-Wing. Confidentiality is hybrid post-quantum on every channel that seals.
-3. Digests are SHA-256, written with their algorithm identifier.
+3. Digests are SHA-256, written with their algorithm identifier. In a row that is the
+   pair `[-16, digest]`, -16 being the COSE identifier of SHA-256. A format that names a
+   digest by its RFC 6920 name writes `sha-256` for the same algorithm.
 4. A reader's suites are those the bundle in force names: signature, key exchange and
    digest (CC 2.6.1.13). A reader refuses what is under a suite not in force.
 5. Both post-quantum halves are structured lattices. The hybrid protects against a break
