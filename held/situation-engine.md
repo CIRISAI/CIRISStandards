@@ -13,7 +13,7 @@ about a capability, and what is held.
 | Buckets (CC 7.3.2) | B and C |
 | Its description language | HSL, public (`hsl/`) |
 | Its Creator Intent Statement | exists as a draft, held privately by the steward |
-| Digest of that statement | `sha-256` `dd3a27d0419ff9ac00df4a483f5f38e8881383d391165a21a14a1e7841aef571` (draft 1, 4 December 2026) |
+| Digest of that statement | `sha-256` `6926be6418ee57a2914fa02de8821a826fb6b797e95afcb89347c803f21f23ba` (draft 1, 4 December 2026) |
 | Tier (CC 7.3.3), computed for the creator to accept or change | Contribution Weight 4 (sole architect); Intent Weight 3 (purposefully designed toward foreseen outcomes); CIS 7; Risk Magnitude 5 (worst case: irreversible or systemic harm, assessed independently of probability); 7 × 5 = 35, divided by 7, gives Stewardship Tier 5, "Mandatory WA sign-off". RM ≥ 4 opens the Catastrophic-Risk Evaluation. The Intent Weight is the creator's own to state: at 2 the tier is still 5, at 1 it is 4 |
 | Review so far | none. No Wise Authority has been asked to sign, and none has signed |
 | The one line that is already fixed | "Do not design the system to bring about consciousness or sentience in it" (CC 7.3.4 C) |
