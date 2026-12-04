@@ -6,9 +6,9 @@ of record; this repository holds the piece or points at it.
 | Piece | What it is | State here |
 |---|---|---|
 | CEG | The signed row: its header, encoding, names, signature, keys, suites and admission (`draft-moore-scitt-ciris-ceg`) | to be added by its owner |
-| Trace | The signed reasoning trace of an agent (`draft-moore-scitt-ciris-trace`) | to be added by its owner |
-| Trace context | The record of what each model call was shown (`draft-moore-scitt-ciris-trace-context`) | to be added by its owner |
-| Capacity scoring | How an agent's traces become a capacity row | to be added by its owner |
+| Trace | The signed reasoning trace of an agent (`draft-moore-scitt-ciris-trace`) | [`trace/`](trace/): working source, not final. It describes trace format 4.0.0 from a development branch and is re-pointed when CIRISAgent 2.25 is tagged |
+| Trace context | The record of what each model call was shown (`draft-moore-scitt-ciris-trace-context`) | [`trace-context/`](trace-context/): working source, not final, on the same terms |
+| Capacity scoring | How an agent's traces become a capacity row (`crc-v1e`, the projection for trace format 4.0.0) | [`capacity-scoring/`](capacity-scoring/): a copy; the source of record is RATCHET `release/calibration/crc-v1e/README.md`. Specification only: no floors, no window length and no decision rule are set, so it states evidence and no score |
 | HSL | The Holon Situation Language (`draft-moore-ciris-hsl`) | [`hsl/README.md`](hsl/README.md), pointing at its source of record |
 | CCAP | The CIRIS Crypto Agility Plan | [`ccap/CCAP.md`](ccap/CCAP.md) |
 
