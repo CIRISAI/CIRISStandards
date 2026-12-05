@@ -5,7 +5,7 @@ of record; this repository holds the piece or points at it.
 
 | Piece | What it is | State here |
 |---|---|---|
-| CEG | The signed row: its header, encoding, names, signature, keys, suites and admission (`draft-moore-scitt-ciris-ceg`) | [`ceg/`](ceg/): -05 as built from the Constitution's rc23 candidate, not submitted; a copy, with the Constitution repository as source of record |
+| CEG | The signed row: its header, encoding, names, signature, keys, suites and admission (`draft-moore-scitt-ciris-ceg`) | [`ceg/`](ceg/): -05 as built at the Constitution's tag `v1.0-rc23-pre13`, not submitted; a copy, with the Constitution repository as source of record |
 | Trace | The signed reasoning trace of an agent (`draft-moore-scitt-ciris-trace`) | [`trace/`](trace/): working source, not final. It describes trace format 4.0.0 from a development branch and is re-pointed when CIRISAgent 3.0 is tagged |
 | Trace context | The record of what each model call was shown (`draft-moore-scitt-ciris-trace-context`) | [`trace-context/`](trace-context/): working source, not final, on the same terms |
 | Capacity scoring | How an agent's traces become a capacity row (`crc-v1e`, the projection for trace format 4.0.0) | [`capacity-scoring/`](capacity-scoring/): a copy; the source of record is RATCHET `release/calibration/crc-v1e/README.md`. Specification only: no floors, no window length and no decision rule are set, so it states evidence and no score |

@@ -3,8 +3,8 @@
 `draft-moore-scitt-ciris-ceg-05`: the signed row of the CIRIS Epistemic Grammar: its
 header, encoding, names, signature, keys, suites and admission.
 
-State: built from the CIRIS Constitution's rc23 candidate, not submitted. It cites the
-Constitution by commit and is rebuilt against the candidate's tag when that tag exists.
+State: built from the CIRIS Constitution at the tag `v1.0-rc23-pre13`, which it cites.
+Not submitted.
 Its section 6.5 is the section earlier revisions numbered 6.4.
 
 Source of record: the CIRIS Constitution repository, `ietf/`. This directory holds a copy
