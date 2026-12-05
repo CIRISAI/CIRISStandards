@@ -54,7 +54,7 @@ Four conditions hold the carry up.
 | Signature | State | Bound |
 |---|---|---|
 | A row's signature | composite | forged only when both halves fall |
-| Trace seal | composite on the current store, which refuses the earlier two-signature form; an agent release that seals through the earlier store still makes that form | such a trace is refused by the current store and counts for no one there |
+| Trace seal | composite on the current store, which refuses the earlier two-signature form; no agent release seals through the earlier store from the first release on the current one | a trace in the earlier form is refused by the current store and counts for no one there |
 | MLS Commit, KeyPackage, Welcome (first suite) | Ed25519 inside rows signed under the composite; a node applies one only from such a row | a break of Ed25519 forges no row and injects no MLS message |
 | MLS leaf (second suite) | composite, with the context `CEG-mls-sign/1` | as a row's |
 | Media chunk trailer | Ed25519 under an ephemeral key that a composite-signed binding names | forged media in a live call, for the life of that key; a chunk is no evidence and is not kept until a composite-signed stream head covers it |
