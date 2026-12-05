@@ -1,6 +1,6 @@
 # Capacity scoring: crc-v1e
 
-`crc-v1e.md` is a copy of RATCHET `release/calibration/crc-v1e/README.md` at commit `8e01b41` (2026-12-04). RATCHET's
+`crc-v1e.md` is a copy of RATCHET `release/calibration/crc-v1e/README.md` at commit `ec9b098` (2026-12-04). RATCHET's
 file is the source of record; this copy is replaced, never edited here.
 
 State: specification only. The members of trace format 4.0.0 a score reads are named and locked. Section 8 (who wrote
